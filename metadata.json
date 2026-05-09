@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind AI",
+  "description": "RAG-Based AI Document Assistant that helps you chat with your PDF, DOCX, and Excel documents using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
